@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Page Replacement Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Page Replacement Algorithm Simulator</h1>
+
+<input type="text" id="pages"
+placeholder="Enter pages like 1 2 3 4">
+
+<br><br>
+
+<input type="number" id="frames"
+placeholder="Enter number of frames">
+
+<br><br>
+
+<select id="algo">
+    <option value="fifo">FIFO</option>
+    <option value="lru">LRU</option>
+    <option value="optimal">Optimal</option>
+</select>
+
+<br><br>
+
+<button onclick="calculate()">Run</button>
+
+<h2>Output</h2>
+
+<pre id="output"></pre>
+
+<h2>Frame Status</h2>
+
+<div id="framesBox"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

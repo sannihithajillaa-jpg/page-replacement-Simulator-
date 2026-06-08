@@ -1,0 +1,22 @@
+body{
+    text-align:center;
+    font-family:Arial;
+}
+
+#framesBox{
+    margin-top:20px;
+}
+
+.row{
+    display:flex;
+    justify-content:center;
+    margin:5px;
+}
+
+.box{
+    border:1px solid black;
+    padding:15px;
+    margin:3px;
+    width:40px;
+    background-color:lightgreen;
+}
